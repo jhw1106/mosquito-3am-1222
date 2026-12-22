@@ -15,7 +15,8 @@ LINE = (
 
 
 def main():
-    # The blanket was a fort; the ankle was a donation.
+    # The blanket was a fort; the ankle outside it was a donation,
+    # and the mosquito has come to collect with a timestamp.
     assert 1 <= len(LINE) <= 100, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
